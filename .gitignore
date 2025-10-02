@@ -1,0 +1,14 @@
+# Node.js dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+
+# Generated output files
+output/
+
+# Input files
+input/
+
+# Lock files
+*.lock
