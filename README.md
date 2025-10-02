@@ -8,6 +8,12 @@ This tool scrapes ChatGPT conversation threads from shared public links and save
 -   Saves conversations first as structured JSON, then converts them to formatted `.txt` files.
 -   Logs failed URLs and errors for easier debugging.
 
+## Core Use Case: From ChatGPT to NotebookLM
+
+This tool was created to streamline a learning workflow, specifically for using ChatGPT to generate study materials and then importing them into a tool like Google's NotebookLM for analysis and practice.
+
+The traditional method requires manually opening each conversation, selecting all the text, and copying it over. This tool automates that entire process. By providing a simple script to extract conversations from shared links, it bridges the gap between generating content in ChatGPT and using it in other powerful platforms for study and practice.
+
 ## How It Works
 
 The process is managed by a main Python script (`bulk_process.py`):
