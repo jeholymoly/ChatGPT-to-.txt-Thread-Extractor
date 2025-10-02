@@ -2,7 +2,6 @@
 
 import json
 from pathlib import Path
-from langdetect import detect
 from rich import print
 import typer
 
@@ -40,11 +39,7 @@ def convert_json_to_txt(json_path: str, verbose: bool = True) -> bool:
         role = msg.get("role", "unknown").capitalize()
         text = msg.get("text", "").strip()
         if text:
-            try:
-                lang = detect(text)
-                lines.append(f"{role}:\n{text} [{lang}]\n")
-            except Exception:
-                lines.append(f"{role}:\n{text}\n")
+            lines.append(f"{role}:\n{text}\n")
 
     txt_filename = sanitize_filename(title) + ".txt"
     output_dir = Path("output/txt")
